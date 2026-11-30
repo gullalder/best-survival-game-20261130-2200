@@ -1,0 +1,9 @@
+{
+  "capture": "Unedited headless Google Chrome renders at 1280x800; keyboard and mouse input through Playwright, with its clock advancing normal animation frames.",
+  "screenshots": [
+    {"file": "1-nightfire.jpg", "scene": "Night refuge: earned axe, shelter, burning campfire and prowler outside the light."},
+    {"file": "2-daylight.jpg", "scene": "Daylight clearing after gathering resources and building a camp."},
+    {"file": "3-title.jpg", "scene": "Title and playable control instructions."},
+    {"file": "4-journal.jpg", "scene": "A completed survival run and play-again journal."}
+  ]
+}
